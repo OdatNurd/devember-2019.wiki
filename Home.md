@@ -11,6 +11,10 @@ As is my custom for Devember, the repository will contain tags which represent
 the state of code at the end of each day of Devember, allowing for easy
 tracking of all changes made from day to day.
 
+The list of projects worked on throughout this Devember is listed below the
+contract and links to a page that gives more information on that particular
+project. You can also view the [overall devlog](devlog).
+
 ## Contract
 
 I, **_OdatNurd_**, will participate to the next Devember. My Devember will be
@@ -30,3 +34,8 @@ YouTube channel (you can find it at <https://odatnurd.net/live>) although this
 did not go as planned since I got quite sick and lost my voice. For this year's
 project there will be some live streaming done, but most likely not on a daily
 basis (and definitely not if I get sick again).
+
+
+## Projects
+
+  * [Sudoku](Sudoku) - Implements a version of Sudoku entirely within Sublime

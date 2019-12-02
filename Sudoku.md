@@ -1,0 +1,20 @@
+# Sudoku
+
+The first project for Devember 2019 is to implement a game directly within
+Sublime, which is something that I've been thinking about for a while now. This
+is generally interesting from the perspective of just seeing if it can be done
+(and if so, how well it would work) and opens the door to simple diversions
+while waiting for a long compile of a project or such.
+
+The intent going into this project is that we'll end up with a playable version
+of Sudoku using a single pre-created board layout. If this works well enough
+then additional work may be put into randomly generating puzzle in order to
+turn this into a more full fledged game.
+
+This project was started on [Devember day 1](day1).
+
+## Progress
+
+  * [Day 1](day1): Set up the initial package and code layout in
+    preparation for implementing some actual game logic.
+
