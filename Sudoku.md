@@ -18,3 +18,7 @@ This project was started on [Devember day 1](day1).
   * [Day 1](day1): Set up the initial package and code layout in
     preparation for implementing some actual game logic.
 
+  * [Day 2](day2): Implement grid display for the game as well as some syntax
+    enhancements that we can use to color things as desired and detect cell
+    boundaries.
+
