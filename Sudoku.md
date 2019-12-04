@@ -22,3 +22,6 @@ This project was started on [Devember day 1](day1).
     enhancements that we can use to color things as desired and detect cell
     boundaries.
 
+  * [Day 3](day3): Tweak the grid display to make the syntax unambiguous and
+    implement some initial rendering logic.
+
