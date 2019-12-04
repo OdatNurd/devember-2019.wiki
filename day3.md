@@ -52,3 +52,5 @@ seems like it's going to work out OK.
 
 With a few more rendering commands under our belt, we should be most of the way
 there for a functional game prototype.
+
+![Sample Grid](https://raw.githubusercontent.com/wiki/OdatNurd/devember-2019/images/day3.png)
