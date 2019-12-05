@@ -25,3 +25,6 @@ This project was started on [Devember day 1](day1).
   * [Day 3](day3): Tweak the grid display to make the syntax unambiguous and
     implement some initial rendering logic.
 
+  * [Day 4](day4): Do some internal refactoring of code to set up our render
+    scheme, and implement some basic controls
+
