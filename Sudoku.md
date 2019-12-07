@@ -26,5 +26,8 @@ This project was started on [Devember day 1](day1).
     implement some initial rendering logic.
 
   * [Day 4](day4): Do some internal refactoring of code to set up our render
-    scheme, and implement some basic controls
+    scheme, and implement some basic controls.
+
+  * [Day 5](day5): Make some final tweaks to the rendering code to change the
+    visual look of things and complete the initial game controls.
 
