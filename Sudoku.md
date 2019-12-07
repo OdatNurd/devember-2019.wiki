@@ -31,3 +31,6 @@ This project was started on [Devember day 1](day1).
   * [Day 5](day5): Make some final tweaks to the rendering code to change the
     visual look of things and complete the initial game controls.
 
+  * [Day 6](day6): Implement proper board validation logic so that we can
+    give appropriate feedback on mistakes.
+
