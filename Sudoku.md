@@ -34,3 +34,7 @@ This project was started on [Devember day 1](day1).
   * [Day 6](day6): Implement proper board validation logic so that we can
     give appropriate feedback on mistakes.
 
+  * [Day 7](day7): Implement some simple visualization changes to make the
+    game a bit easier to play by showing you other answers similar to the one
+    that you're currently selecting.
+
