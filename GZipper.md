@@ -1,0 +1,16 @@
+# GZipper
+
+The second project for Devember 2019 is to implement a plugin that will allow
+you to transparently (or mostly transparently) load and save gzipped text files
+akin to how this works in `vim`.
+
+Essentially the idea is that if you open a `gz` file, the plugin will uncompress
+it for you so that you can edit/view, and every time you save the original file
+gets recompressed.
+
+This project was started on [Devember day 8](day8).
+
+## Progress
+
+  * [Day 8](day8): Initial version of the plugin; as a proof of concept it does
+    what it should, but it could be better.

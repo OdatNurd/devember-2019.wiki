@@ -39,3 +39,4 @@ basis (and definitely not if I get sick again).
 ## Projects
 
   * [Sudoku](Sudoku) - Implements a version of Sudoku entirely within Sublime
+  * [GZipper](GZipper) - Implement a plugin for opening/saving gzipped files
