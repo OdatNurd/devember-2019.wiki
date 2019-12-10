@@ -14,3 +14,6 @@ This project was started on [Devember day 8](day8).
 
   * [Day 8](day8): Initial version of the plugin; as a proof of concept it does
     what it should, but it could be better.
+
+  * [Day 9](day9): Flesh out the original version into a more complete package,
+    including being able to compress files on the fly.
