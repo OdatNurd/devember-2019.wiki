@@ -17,3 +17,6 @@ This project was started on [Devember day 8](day8).
 
   * [Day 9](day9): Flesh out the original version into a more complete package,
     including being able to compress files on the fly.
+
+  * [Day 10](day10): Fix some issues related to saving the temporary gzipped
+    file and do some generic code cleanup.
