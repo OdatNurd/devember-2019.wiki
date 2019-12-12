@@ -20,3 +20,6 @@ This project was started on [Devember day 8](day08).
 
   * [Day 10](day10): Fix some issues related to saving the temporary gzipped
     file and do some generic code cleanup.
+
+  * [Day 11](day11): Make our compression code multi-threaded so that long
+    compress or uncompress operations don't lock the user interface
