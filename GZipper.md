@@ -8,14 +8,14 @@ Essentially the idea is that if you open a `gz` file, the plugin will uncompress
 it for you so that you can edit/view, and every time you save the original file
 gets recompressed.
 
-This project was started on [Devember day 8](day8).
+This project was started on [Devember day 8](day08).
 
 ## Progress
 
-  * [Day 8](day8): Initial version of the plugin; as a proof of concept it does
+  * [Day 8](day08): Initial version of the plugin; as a proof of concept it does
     what it should, but it could be better.
 
-  * [Day 9](day9): Flesh out the original version into a more complete package,
+  * [Day 9](day09): Flesh out the original version into a more complete package,
     including being able to compress files on the fly.
 
   * [Day 10](day10): Fix some issues related to saving the temporary gzipped
