@@ -23,3 +23,7 @@ This project was started on [Devember day 8](day08).
 
   * [Day 11](day11): Make our compression code multi-threaded so that long
     compress or uncompress operations don't lock the user interface
+
+  * [Day 12](day12): Create our temporary output files in a more logical way,
+    and shake our fists in rage at how `send2trash` handles files on a different
+    mount point under Linux.
