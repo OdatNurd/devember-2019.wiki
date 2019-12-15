@@ -27,3 +27,6 @@ This project was started on [Devember day 8](day08).
   * [Day 12](day12): Create our temporary output files in a more logical way,
     and shake our fists in rage at how `send2trash` handles files on a different
     mount point under Linux.
+
+  * [Day 13](day13): Ensure that we don't clobber existing files without warning
+    and allow the user to specify cleanup operations.
