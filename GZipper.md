@@ -30,3 +30,6 @@ This project was started on [Devember day 8](day08).
 
   * [Day 13](day13): Ensure that we don't clobber existing files without warning
     and allow the user to specify cleanup operations.
+
+  * [Day 14](day14): Finish up the package documentation and add a command that
+    allows you to delete the underlying `gzip` file.
