@@ -1,0 +1,18 @@
+# YouTuberizer
+
+The third project for Devember 2019 is a little more ambitious, and aims to
+implement a plugin  that can talk to YouTube to do searches and potentially
+updates as well. This one may run over two weeks or may get short shrift
+depending on how well things go.
+
+The overall idea for this is to help make YouTube channel management tasks a
+little easier by using Sublime, since I tend to have it open 24/7 anyway. So
+I'd like to be able to at least pull down information on videos on my channel
+(and others) as well as perhaps be able to update information as well.
+
+This project was started on [Devember day 15](day15).
+
+## Progress
+
+  * [Day 15](day15): Do research into how the YouTube Data API works; there is
+    no code for this day.

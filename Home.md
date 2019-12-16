@@ -40,3 +40,4 @@ basis (and definitely not if I get sick again).
 
   * [Sudoku](Sudoku) - Implements a version of Sudoku entirely within Sublime
   * [GZipper](GZipper) - Implement a plugin for opening/saving gzipped files
+  * [YouTuberizer](YouTuberizer) - Implement a plugin for interfacing with YouTube from Sublime Text
