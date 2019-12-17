@@ -16,3 +16,7 @@ This project was started on [Devember day 15](day15).
 
   * [Day 15](day15): Do research into how the YouTube Data API works; there is
     no code for this day.
+
+  * [Day 16](day16): Set up a project on the Google developer dashboard, get
+    some libraries into Sublime, and generate a simple list of videos to the
+    console.
