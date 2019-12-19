@@ -20,3 +20,6 @@ This project was started on [Devember day 15](day15).
   * [Day 16](day16): Set up a project on the Google developer dashboard, get
     some libraries into Sublime, and generate a simple list of videos to the
     console.
+
+  * [Day 17](day17): Clean up the code and get it to cache credentials so that
+    it's less of a pain to use. It's now a command that you can execute at will.
