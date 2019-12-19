@@ -23,3 +23,6 @@ This project was started on [Devember day 15](day15).
 
   * [Day 17](day17): Clean up the code and get it to cache credentials so that
     it's less of a pain to use. It's now a command that you can execute at will.
+
+  * [Day 18](day18): Do some more research into OAuth2 data flows to get things
+    more clear.
