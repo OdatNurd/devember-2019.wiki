@@ -26,3 +26,6 @@ This project was started on [Devember day 15](day15).
 
   * [Day 18](day18): Do some more research into OAuth2 data flows to get things
     more clear.
+
+  * [Day19](day19): Include encryption on the stored credentials, and inline
+    our configuration so we can run packaged.
