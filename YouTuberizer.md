@@ -32,3 +32,6 @@ This project was started on [Devember day 15](day15).
 
   * [Day 20](day20): Start working on separating the networking aspect into its
     own thead.
+
+  * [Day 21](day21): Finalized the design for how the network thread and the
+    user facing code will interact with each other.
