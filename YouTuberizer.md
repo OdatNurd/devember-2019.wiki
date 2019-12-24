@@ -35,3 +35,5 @@ This project was started on [Devember day 15](day15).
 
   * [Day 21](day21): Finalized the design for how the network thread and the
     user facing code will interact with each other.
+
+  * [Day22](day22): No coding or work was done on this day
