@@ -39,3 +39,7 @@ This project was started on [Devember day 15](day15).
   * [Day 22](day22): No coding or work was done on this day.
 
   * [Day 23](day23): Work on fleshing out the new network abstraction code.
+
+  * [Day 24](day24): Debugging why our network requests seem to be failing in a
+    way that seems like it could never have worked (although demonstrably it
+    did).
