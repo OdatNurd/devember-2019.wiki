@@ -43,3 +43,6 @@ This project was started on [Devember day 15](day15).
   * [Day 24](day24): Debugging why our network requests seem to be failing in a
     way that seems like it could never have worked (although demonstrably it
     did).
+
+  * [Day 25](day25): Fix the bug with our network requests not working, and
+    finalize the design and coding for our new network code.
