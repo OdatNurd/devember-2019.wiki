@@ -46,3 +46,5 @@ This project was started on [Devember day 15](day15).
 
   * [Day 25](day25): Fix the bug with our network requests not working, and
     finalize the design and coding for our new network code.
+
+  * [Day 26](day26): Clean up the network code and flesh out some functionality
