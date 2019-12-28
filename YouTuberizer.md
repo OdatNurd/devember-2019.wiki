@@ -48,3 +48,5 @@ This project was started on [Devember day 15](day15).
     finalize the design and coding for our new network code.
 
   * [Day 26](day26): Clean up the network code and flesh out some functionality
+
+  * [Day 27](day27): A small bit of code refactoring and a bunch of research
